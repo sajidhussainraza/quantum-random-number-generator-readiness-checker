@@ -1,0 +1,13 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,QRNG-unit-1,entropy_source_validated,Entropy source not validated,Unvalidated quantum noise claims cannot support key generation.,Validate the entropy source against SP 800-90B style tests.,48.5,D,UNGUARDED
+critical,QRNG-unit-2,continuous_health_tests,No continuous health tests,A failing device silently degrades to predictable output.,Run startup and continuous health tests with fail-closed behaviour.,48.5,D,UNGUARDED
+critical,QRNG-unit-3,entropy_source_validated,Entropy source not validated,Unvalidated quantum noise claims cannot support key generation.,Validate the entropy source against SP 800-90B style tests.,48.5,D,UNGUARDED
+high,QRNG-unit-1,certification_evidence,No certification evidence,Uncertified devices cannot be trusted in regulated estates.,Require recognised certification or independent evaluation.,48.5,D,UNGUARDED
+high,QRNG-unit-1,post_processing_documented,Post-processing not documented,Conditioning choices change the real entropy delivered.,Document extraction and conditioning with entropy accounting.,48.5,D,UNGUARDED
+high,QRNG-unit-2,fallback_csprng_seeded,No seeded CSPRNG fallback,QRNG outage must not halt or weaken key generation.,Seed a vetted CSPRNG and fail over automatically.,48.5,D,UNGUARDED
+high,QRNG-unit-3,certification_evidence,No certification evidence,Uncertified devices cannot be trusted in regulated estates.,Require recognised certification or independent evaluation.,48.5,D,UNGUARDED
+high,QRNG-unit-3,post_processing_documented,Post-processing not documented,Conditioning choices change the real entropy delivered.,Document extraction and conditioning with entropy accounting.,48.5,D,UNGUARDED
+medium,QRNG-unit-1,throughput_headroom,Throughput has no headroom,Starved consumers reuse or stretch random material.,Provision at least twice peak entropy demand.,48.5,D,UNGUARDED
+medium,QRNG-unit-2,tamper_detection,No tamper detection,Physical interference with optics changes output statistics.,Add tamper-evident enclosure and anomaly alarms.,48.5,D,UNGUARDED
+medium,QRNG-unit-3,throughput_headroom,Throughput has no headroom,Starved consumers reuse or stretch random material.,Provision at least twice peak entropy demand.,48.5,D,UNGUARDED
+low,QRNG-unit-2,monitoring_integrated,QRNG not monitored,"Silent degradation is discovered at audit, not at failure.",Monitor health-test status and output rates centrally.,48.5,D,UNGUARDED

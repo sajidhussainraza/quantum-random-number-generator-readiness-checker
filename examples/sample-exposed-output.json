@@ -1,0 +1,125 @@
+{
+  "tool": "quantum-random-number-generator-readiness-checker",
+  "version": "1.0.0",
+  "title": "Quantum Random Number Generator Readiness Checker",
+  "organization": "Example Organization",
+  "score": 48.5,
+  "grade": "D",
+  "verdict": "UNGUARDED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "QRNG-unit-1",
+      "score": 46.0,
+      "label": "critical"
+    },
+    {
+      "id": "QRNG-unit-2",
+      "score": 54.0,
+      "label": "high"
+    },
+    {
+      "id": "QRNG-unit-3",
+      "score": 46.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "QRNG-unit-1",
+      "id": "entropy_source_validated",
+      "title": "Entropy source not validated",
+      "detail": "Unvalidated quantum noise claims cannot support key generation.",
+      "fix": "Validate the entropy source against SP 800-90B style tests."
+    },
+    {
+      "severity": "critical",
+      "subject": "QRNG-unit-2",
+      "id": "continuous_health_tests",
+      "title": "No continuous health tests",
+      "detail": "A failing device silently degrades to predictable output.",
+      "fix": "Run startup and continuous health tests with fail-closed behaviour."
+    },
+    {
+      "severity": "critical",
+      "subject": "QRNG-unit-3",
+      "id": "entropy_source_validated",
+      "title": "Entropy source not validated",
+      "detail": "Unvalidated quantum noise claims cannot support key generation.",
+      "fix": "Validate the entropy source against SP 800-90B style tests."
+    },
+    {
+      "severity": "high",
+      "subject": "QRNG-unit-1",
+      "id": "certification_evidence",
+      "title": "No certification evidence",
+      "detail": "Uncertified devices cannot be trusted in regulated estates.",
+      "fix": "Require recognised certification or independent evaluation."
+    },
+    {
+      "severity": "high",
+      "subject": "QRNG-unit-1",
+      "id": "post_processing_documented",
+      "title": "Post-processing not documented",
+      "detail": "Conditioning choices change the real entropy delivered.",
+      "fix": "Document extraction and conditioning with entropy accounting."
+    },
+    {
+      "severity": "high",
+      "subject": "QRNG-unit-2",
+      "id": "fallback_csprng_seeded",
+      "title": "No seeded CSPRNG fallback",
+      "detail": "QRNG outage must not halt or weaken key generation.",
+      "fix": "Seed a vetted CSPRNG and fail over automatically."
+    },
+    {
+      "severity": "high",
+      "subject": "QRNG-unit-3",
+      "id": "certification_evidence",
+      "title": "No certification evidence",
+      "detail": "Uncertified devices cannot be trusted in regulated estates.",
+      "fix": "Require recognised certification or independent evaluation."
+    },
+    {
+      "severity": "high",
+      "subject": "QRNG-unit-3",
+      "id": "post_processing_documented",
+      "title": "Post-processing not documented",
+      "detail": "Conditioning choices change the real entropy delivered.",
+      "fix": "Document extraction and conditioning with entropy accounting."
+    },
+    {
+      "severity": "medium",
+      "subject": "QRNG-unit-1",
+      "id": "throughput_headroom",
+      "title": "Throughput has no headroom",
+      "detail": "Starved consumers reuse or stretch random material.",
+      "fix": "Provision at least twice peak entropy demand."
+    },
+    {
+      "severity": "medium",
+      "subject": "QRNG-unit-2",
+      "id": "tamper_detection",
+      "title": "No tamper detection",
+      "detail": "Physical interference with optics changes output statistics.",
+      "fix": "Add tamper-evident enclosure and anomaly alarms."
+    },
+    {
+      "severity": "medium",
+      "subject": "QRNG-unit-3",
+      "id": "throughput_headroom",
+      "title": "Throughput has no headroom",
+      "detail": "Starved consumers reuse or stretch random material.",
+      "fix": "Provision at least twice peak entropy demand."
+    },
+    {
+      "severity": "low",
+      "subject": "QRNG-unit-2",
+      "id": "monitoring_integrated",
+      "title": "QRNG not monitored",
+      "detail": "Silent degradation is discovered at audit, not at failure.",
+      "fix": "Monitor health-test status and output rates centrally."
+    }
+  ]
+}

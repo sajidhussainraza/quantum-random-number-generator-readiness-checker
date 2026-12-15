@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "qrng_units": [
+    {
+      "id": "QRNG-unit-1",
+      "criticality": "critical",
+      "entropy_source_validated": false,
+      "continuous_health_tests": true,
+      "post_processing_documented": false,
+      "fallback_csprng_seeded": true,
+      "certification_evidence": false,
+      "tamper_detection": true,
+      "throughput_headroom": false,
+      "monitoring_integrated": true
+    },
+    {
+      "id": "QRNG-unit-2",
+      "criticality": "high",
+      "entropy_source_validated": true,
+      "continuous_health_tests": false,
+      "post_processing_documented": true,
+      "fallback_csprng_seeded": false,
+      "certification_evidence": true,
+      "tamper_detection": false,
+      "throughput_headroom": true,
+      "monitoring_integrated": false
+    },
+    {
+      "id": "QRNG-unit-3",
+      "criticality": "medium",
+      "entropy_source_validated": false,
+      "continuous_health_tests": true,
+      "post_processing_documented": false,
+      "fallback_csprng_seeded": true,
+      "certification_evidence": false,
+      "tamper_detection": true,
+      "throughput_headroom": false,
+      "monitoring_integrated": true
+    }
+  ]
+}

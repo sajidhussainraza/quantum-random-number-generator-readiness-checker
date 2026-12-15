@@ -1,0 +1,50 @@
+Quantum Random Number Generator Readiness Checker
+=================================================
+Organization: Example Organization
+Score: 48.5/100  Grade: D  Verdict: UNGUARDED
+Items assessed: 3  Findings: 12
+
+Item scores:
+  - QRNG-unit-1: 46.0/100 (critical)
+  - QRNG-unit-2: 54.0/100 (high)
+  - QRNG-unit-3: 46.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] QRNG-unit-1: Entropy source not validated
+  Unvalidated quantum noise claims cannot support key generation.
+  Fix: Validate the entropy source against SP 800-90B style tests.
+[CRITICAL] QRNG-unit-2: No continuous health tests
+  A failing device silently degrades to predictable output.
+  Fix: Run startup and continuous health tests with fail-closed behaviour.
+[CRITICAL] QRNG-unit-3: Entropy source not validated
+  Unvalidated quantum noise claims cannot support key generation.
+  Fix: Validate the entropy source against SP 800-90B style tests.
+[HIGH] QRNG-unit-1: No certification evidence
+  Uncertified devices cannot be trusted in regulated estates.
+  Fix: Require recognised certification or independent evaluation.
+[HIGH] QRNG-unit-1: Post-processing not documented
+  Conditioning choices change the real entropy delivered.
+  Fix: Document extraction and conditioning with entropy accounting.
+[HIGH] QRNG-unit-2: No seeded CSPRNG fallback
+  QRNG outage must not halt or weaken key generation.
+  Fix: Seed a vetted CSPRNG and fail over automatically.
+[HIGH] QRNG-unit-3: No certification evidence
+  Uncertified devices cannot be trusted in regulated estates.
+  Fix: Require recognised certification or independent evaluation.
+[HIGH] QRNG-unit-3: Post-processing not documented
+  Conditioning choices change the real entropy delivered.
+  Fix: Document extraction and conditioning with entropy accounting.
+[MEDIUM] QRNG-unit-1: Throughput has no headroom
+  Starved consumers reuse or stretch random material.
+  Fix: Provision at least twice peak entropy demand.
+[MEDIUM] QRNG-unit-2: No tamper detection
+  Physical interference with optics changes output statistics.
+  Fix: Add tamper-evident enclosure and anomaly alarms.
+[MEDIUM] QRNG-unit-3: Throughput has no headroom
+  Starved consumers reuse or stretch random material.
+  Fix: Provision at least twice peak entropy demand.
+[LOW] QRNG-unit-2: QRNG not monitored
+  Silent degradation is discovered at audit, not at failure.
+  Fix: Monitor health-test status and output rates centrally.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.

@@ -1,0 +1,28 @@
+{
+  "tool": "quantum-random-number-generator-readiness-checker",
+  "version": "1.0.0",
+  "title": "Quantum Random Number Generator Readiness Checker",
+  "organization": "Example Organization",
+  "score": 100.0,
+  "grade": "A",
+  "verdict": "HARDENED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "QRNG-unit-1",
+      "score": 100.0,
+      "label": "critical"
+    },
+    {
+      "id": "QRNG-unit-2",
+      "score": 100.0,
+      "label": "high"
+    },
+    {
+      "id": "QRNG-unit-3",
+      "score": 100.0,
+      "label": "medium"
+    }
+  ],
+  "findings": []
+}
